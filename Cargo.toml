@@ -1,0 +1,13 @@
+[workspace]
+members = [
+    "livekit-api",
+    "sqlx",
+    "sqlx-macros-core",
+]
+
+[workspace.package]
+edition = "2021"
+license = "MIT OR Apache-2.0"
+
+[workspace.metadata]
+description = "Pinned crate snapshots with Midwest-AI-Solutions security patches"
